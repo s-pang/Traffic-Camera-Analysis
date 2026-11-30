@@ -3,9 +3,13 @@ Programming Language Design and Implementation Assignment: Provide queried infor
 
 # Table of Contents 
 [Features](#features)
+
 [Summary](#summary)
+
 [Demos](#demos)
+
 [Usage Instructions](#usage-insructions)
+
 [Citations](#citations)
 
 ## Features

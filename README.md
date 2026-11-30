@@ -24,6 +24,7 @@ Homework assignment for using python and SQL together. Draws from a preexisting 
 https://github.com/user-attachments/assets/474e7940-bbf7-4796-b5da-193b97cc99b0
 
 Main Menu Screen:
+
 <img width="563" height="450" alt="image" src="https://github.com/user-attachments/assets/41e7b3bc-0c5a-4e8f-b387-efcac640fe8f" />
 
 ## Usage Instructions 
